@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms fennec_thermal_telemetry_reentrancy_blocked
+#print axioms fennec_thermal_telemetry_underpaid_rejected
+#print axioms fennec_thermal_telemetry_zero_owner_rejected
+#print axioms fennec_thermal_telemetry_mint_preserves_cap
+#print axioms fennec_thermal_telemetry_mint_conserves_supply_diff
+end LeanVerify
